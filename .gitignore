@@ -1,0 +1,20 @@
+# Unreal Engine
+.vs/
+.vscode/
+
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Visual Studio
+*.sln
+*.suo
+*.VC.db
+*.VC.opendb
+
+# Build files
+Build/*
+
+# Ignore logs
+*.log
